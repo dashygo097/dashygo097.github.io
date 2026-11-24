@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import TechGroup from "./TechGroup.vue";
 import GitHubStats from "./GitHubStats.vue";
+import GirlfriendReveal from "./GirlfriendReveal.vue";
 
 const username = "dashygo097";
 const tools = [
@@ -102,6 +103,7 @@ const interests = [
             :key="group.title"
             v-bind="group"
           />
+          <GirlfriendReveal />
         </div>
       </section>
 
