@@ -31,9 +31,12 @@ const languages = [
   "LaTeX",
 ];
 const interests = [
-  { title: "Digital IC", items: ["Verilog", "SystemVerilog", "Chisel"] },
+  {
+    title: "Digital IC",
+    items: ["Verilog", "SystemVerilog", "Chisel", "Synopsys"],
+  },
   { title: "Graphics", items: ["OpenGL", "Vulkan", "GLSL", "SPIR-V"] },
-  { title: "Compilers", items: ["LLVM", "MLIR"] },
+  { title: "Compilers", items: ["LLVM", "MLIR", "CIRCT"] },
   { title: "Machine Learning & AI Infra", items: ["PyTorch", "ONNX", "CUDA"] },
   {
     title: "Web & App",
