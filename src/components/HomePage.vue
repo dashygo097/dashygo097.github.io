@@ -26,6 +26,9 @@ const languages = [
   "JavaScript",
   "TypeScript",
   "Scala",
+  "Kotlin",
+  "GLSL",
+  "Slang",
   "HTML",
   "CSS",
   "LaTeX",
@@ -33,9 +36,9 @@ const languages = [
 const interests = [
   {
     title: "Digital IC",
-    items: ["Verilog", "SystemVerilog", "Chisel", "Synopsys"],
+    items: ["Verilog", "SystemVerilog", "Chisel", "Synopsys Toolchain"],
   },
-  { title: "Graphics", items: ["OpenGL", "Vulkan", "GLSL", "SPIR-V"] },
+  { title: "Graphics", items: ["OpenGL", "Vulkan", "SPIR-V"] },
   { title: "Compilers", items: ["LLVM", "MLIR", "CIRCT"] },
   { title: "Machine Learning & AI Infra", items: ["PyTorch", "ONNX", "CUDA"] },
   {
